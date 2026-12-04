@@ -1,0 +1,28 @@
+{"ts": "2026-12-04T07:04:26.774773Z", "run_id": "b96d3a42e293", "event": "RUN_STARTED", "stage": null, "agent": null, "company": "Sarvam AI", "website": "https://www.sarvam.ai/", "instruction": "Research the target as a potential B2B customer for the hypothetical ICP."}
+{"ts": "2026-12-04T07:04:26.801679Z", "run_id": "b96d3a42e293", "event": "WORK_STARTED", "stage": "discovery", "agent": "company_discovery_agent", "attempt": 1, "feedback_items": 0}
+{"ts": "2026-12-04T07:04:26.826739Z", "run_id": "b96d3a42e293", "event": "WORK_FINISHED", "stage": "discovery", "agent": "company_discovery_agent", "attempt": 1, "error": null, "seconds": 0.0145}
+{"ts": "2026-12-04T07:04:26.862181Z", "run_id": "b96d3a42e293", "event": "REVIEW_DECISION", "stage": "discovery", "agent": "discovery_review_agent", "attempt": 1, "decision": "APPROVED", "issues": [], "seconds": 0.0162}
+{"ts": "2026-12-04T07:04:26.876079Z", "run_id": "b96d3a42e293", "event": "STAGE_APPROVED", "stage": "discovery", "agent": null, "attempts": 1}
+{"ts": "2026-12-04T07:04:26.890762Z", "run_id": "b96d3a42e293", "event": "WORK_STARTED", "stage": "research", "agent": "company_research_agent", "attempt": 1, "feedback_items": 0}
+{"ts": "2026-12-04T07:04:26.919629Z", "run_id": "b96d3a42e293", "event": "WORK_FINISHED", "stage": "research", "agent": "company_research_agent", "attempt": 1, "error": null, "seconds": 0.0237}
+{"ts": "2026-12-04T07:04:26.962240Z", "run_id": "b96d3a42e293", "event": "REVIEW_DECISION", "stage": "research", "agent": "research_review_agent", "attempt": 1, "decision": "APPROVED", "issues": [], "seconds": 0.0298}
+{"ts": "2026-12-04T07:04:26.977031Z", "run_id": "b96d3a42e293", "event": "STAGE_APPROVED", "stage": "research", "agent": null, "attempts": 1}
+{"ts": "2026-12-04T07:04:26.989561Z", "run_id": "b96d3a42e293", "event": "WORK_STARTED", "stage": "decision_makers", "agent": "decision_maker_discovery_agent", "attempt": 1, "feedback_items": 0}
+{"ts": "2026-12-04T07:04:27.005402Z", "run_id": "b96d3a42e293", "event": "WORK_FINISHED", "stage": "decision_makers", "agent": "decision_maker_discovery_agent", "attempt": 1, "error": null, "seconds": 0.0101}
+{"ts": "2026-12-04T07:04:27.038894Z", "run_id": "b96d3a42e293", "event": "REVIEW_DECISION", "stage": "decision_makers", "agent": "decision_maker_review_agent", "attempt": 1, "decision": "APPROVED", "issues": [], "seconds": 0.0048}
+{"ts": "2026-12-04T07:04:27.053169Z", "run_id": "b96d3a42e293", "event": "STAGE_APPROVED", "stage": "decision_makers", "agent": null, "attempts": 1}
+{"ts": "2026-12-04T07:04:27.069339Z", "run_id": "b96d3a42e293", "event": "WORK_STARTED", "stage": "qualification", "agent": "lead_qualification_agent", "attempt": 1, "feedback_items": 0}
+{"ts": "2026-12-04T07:04:27.076840Z", "run_id": "b96d3a42e293", "event": "WORK_FINISHED", "stage": "qualification", "agent": "lead_qualification_agent", "attempt": 1, "error": null, "seconds": 0.013}
+{"ts": "2026-12-04T07:04:27.123036Z", "run_id": "b96d3a42e293", "event": "REVIEW_DECISION", "stage": "qualification", "agent": "qualification_review_agent", "attempt": 1, "decision": "APPROVED", "issues": [], "seconds": 0.0084}
+{"ts": "2026-12-04T07:04:27.126850Z", "run_id": "b96d3a42e293", "event": "STAGE_APPROVED", "stage": "qualification", "agent": null, "attempts": 1}
+{"ts": "2026-12-04T07:04:27.142338Z", "run_id": "b96d3a42e293", "event": "WORK_STARTED", "stage": "verification", "agent": "information_verification_agent", "attempt": 1, "feedback_items": 0}
+{"ts": "2026-12-04T07:04:27.241478Z", "run_id": "b96d3a42e293", "event": "WORK_FINISHED", "stage": "verification", "agent": "information_verification_agent", "attempt": 1, "error": null, "seconds": 0.0877}
+{"ts": "2026-12-04T07:04:27.287371Z", "run_id": "b96d3a42e293", "event": "REVIEW_DECISION", "stage": "verification", "agent": "verification_review_agent", "attempt": 1, "decision": "APPROVED", "issues": [], "seconds": 0.0193}
+{"ts": "2026-12-04T07:04:27.301232Z", "run_id": "b96d3a42e293", "event": "STAGE_APPROVED", "stage": "verification", "agent": null, "attempts": 1}
+{"ts": "2026-12-04T07:04:27.316993Z", "run_id": "b96d3a42e293", "event": "WORK_STARTED", "stage": "reporting", "agent": "reporting_agent", "attempt": 1, "feedback_items": 0}
+{"ts": "2026-12-04T07:04:27.324623Z", "run_id": "b96d3a42e293", "event": "WORK_FINISHED", "stage": "reporting", "agent": "reporting_agent", "attempt": 1, "error": null, "seconds": 0.0019}
+{"ts": "2026-12-04T07:04:27.356160Z", "run_id": "b96d3a42e293", "event": "REVIEW_DECISION", "stage": "reporting", "agent": "reporting_review_agent", "attempt": 1, "decision": "APPROVED", "issues": [], "seconds": 0.0085}
+{"ts": "2026-12-04T07:04:27.369898Z", "run_id": "b96d3a42e293", "event": "STAGE_APPROVED", "stage": "reporting", "agent": null, "attempts": 1}
+{"ts": "2026-12-04T07:04:27.373899Z", "run_id": "b96d3a42e293", "event": "FINAL_REVIEW_STARTED", "stage": null, "agent": "final_action_review_agent"}
+{"ts": "2026-12-04T07:04:27.389647Z", "run_id": "b96d3a42e293", "event": "FINAL_REVIEW_DECISION", "stage": null, "agent": "final_action_review_agent", "ready": true, "blocking": [], "warnings": ["EXTRACT_FIDELITY", "OPEN_CONFLICTS"]}
+{"ts": "2026-12-04T07:04:27.389647Z", "run_id": "b96d3a42e293", "event": "AWAITING_BDA_APPROVAL", "stage": null, "agent": null}

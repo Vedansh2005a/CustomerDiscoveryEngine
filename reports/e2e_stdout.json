@@ -1,0 +1,71 @@
+{
+  "run_id": "sarvam-e2e-001",
+  "status": "AWAITING_BDA",
+  "metrics": {
+    "agent_task_success_rate": 1.0,
+    "review_approval_rate": 1.0,
+    "first_pass_approval_rate": 1.0,
+    "rework_rate": 0.0,
+    "total_retries": 0,
+    "attempts_per_stage": {
+      "discovery": 1,
+      "research": 1,
+      "decision_makers": 1,
+      "qualification": 1,
+      "verification": 1,
+      "reporting": 1
+    },
+    "unsupported_claim_rate": 0.0,
+    "unsupported_claim_issues_at_first_review": 0,
+    "fact_claims_reverified": 150,
+    "source_coverage": {
+      "fact_claims_with_verified_quote": "150/150",
+      "claims_corroborated_by_2plus_sources": "12/86",
+      "corroboration_rate": 0.14,
+      "distinct_sources_cited": "9/9"
+    },
+    "research_completeness": {
+      "topics_covered": "12/12",
+      "ratio": 1.0,
+      "missing": []
+    },
+    "workflow_completed": true,
+    "stages_approved": "6/6",
+    "latency_seconds": {
+      "per_stage_work": {
+        "discovery": 0.0052,
+        "research": 0.0062,
+        "decision_makers": 0.0044,
+        "qualification": 0.0032,
+        "verification": 0.0281,
+        "reporting": 0.0006
+      },
+      "per_stage_review": {
+        "discovery": 0.0037,
+        "research": 0.0077,
+        "decision_makers": 0.0034,
+        "qualification": 0.0028,
+        "verification": 0.0062,
+        "reporting": 0.0056
+      },
+      "total_agent_seconds": 0.0771,
+      "wall_clock_seconds": 0.242
+    },
+    "qualification_consistency": {
+      "runs": 5,
+      "scores": [
+        65.0,
+        65.0,
+        65.0,
+        65.0,
+        65.0
+      ],
+      "stdev": 0.0,
+      "consistent": true
+    },
+    "tokens_and_cost": {
+      "llm_calls": 0,
+      "note": "No LLM provider was configured; all agent logic was deterministic, so tokens and cost are zero by construction."
+    }
+  }
+}

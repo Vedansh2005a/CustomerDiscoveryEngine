@@ -1,0 +1,15 @@
+[project]
+name = "customer-discovery-engine"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["langgraph", "langchain-core", "pydantic>=2", "pydantic-settings", "fastapi", "uvicorn", "httpx", "sqlalchemy", "psycopg[binary]", "anthropic", "openai"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
